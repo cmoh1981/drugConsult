@@ -1,0 +1,29 @@
+﻿steps:
+  - name: gcr.io/cloud-builders/gcloud
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        gcloud run deploy pharmacy-voice-api \
+          --source backend \
+          --region asia-northeast3 \
+          --allow-unauthenticated \
+          --port 8080 \
+          --set-env-vars DATA_GO_KR_SERVICE_KEY=$_DATA_GO_KR_SERVICE_KEY,\
+CLOVA_STUDIO_API_KEY=$_CLOVA_STUDIO_API_KEY,\
+CLOVA_STUDIO_BASE_URL=https://clovastudio.stream.ntruss.com/v1/openai,\
+CLOVA_MODEL=HCX-005,\
+NCP_API_KEY_ID=$_NCP_API_KEY_ID,\
+NCP_API_KEY=$_NCP_API_KEY,\
+CLOVA_STT_URL=https://naveropenapi.apigw.ntruss.com/recog/v1/stt,\
+CLOVA_TTS_URL=https://naveropenapi.apigw.ntruss.com/tts-premium/v1/tts,\
+CLOVA_TTS_VOICE=nara,\
+CLOVA_TTS_FORMAT=wav,\
+CLOVA_TTS_SAMPLING_RATE=16000,\
+MAX_AUDIO_BYTES=5242880
+
+substitutions:
+  _DATA_GO_KR_SERVICE_KEY: ""
+  _CLOVA_STUDIO_API_KEY: ""
+  _NCP_API_KEY_ID: ""
+  _NCP_API_KEY: ""
