@@ -3,3 +3,10 @@
 /docs/*.key
 /.env
 /my-app
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
