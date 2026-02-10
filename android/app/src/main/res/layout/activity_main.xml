@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/background">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="?? ?? ??"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/text" />
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="?? ?"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/muted" />
+
+    <EditText
+        android:id="@+id/input"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginTop="16dp"
+        android:hint="?? ?? ??? (????)"
+        android:gravity="top|start"
+        android:backgroundTint="@color/brand" />
+
+    <Button
+        android:id="@+id/sendBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="?? (???)"
+        android:layout_marginTop="12dp"
+        style="@style/PrimaryButton" />
+
+    <Button
+        android:id="@+id/pttBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="??? ???"
+        android:layout_marginTop="8dp"
+        style="@style/SecondaryButton" />
+
+    <TextView
+        android:id="@+id/response"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="??? ??? ?????"
+        android:textSize="16sp"
+        android:textColor="@color/text" />
+
+    <Button
+        android:id="@+id/escalateBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="?? ??"
+        android:layout_marginTop="12dp"
+        style="@style/PrimaryButton" />
+
+</LinearLayout>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>?? ????</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Pharmacy Live Console</p>
+        <h1>?? ????</h1>
+        <p class="subtitle">??? ?? ??? ? ?? ??</p>
+      </div>
+      <div class="status" id="status">?? ??</div>
+    </header>
+
+    <main class="grid">
+      <section class="panel">
+        <div class="panel-header">
+          <h2>??? ??</h2>
+          <input id="session-filter" class="filter" placeholder="?? ID ??" />
+        </div>
+        <div id="stream" class="stream"></div>
+      </section>
+
+      <section class="panel side">
+        <h2>?? ??</h2>
+        <div id="alerts" class="alerts"></div>
+        <button id="connect-btn" class="primary">?? ??</button>
+        <p class="hint">??? ?? ? ?? ??? ?????.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
