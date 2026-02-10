@@ -22,3 +22,6 @@
 - Backend skeleton + API contracts
 - Android app PTT UI
 - Dashboard live stream UI
+
+
+<!-- CI trigger -->
